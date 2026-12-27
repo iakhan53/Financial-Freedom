@@ -14,7 +14,7 @@ with st.sidebar:
     api_key = st.text_input("Groq API Key", value=os.getenv("GROQ_API_KEY", ""), type="password")
     model = st.selectbox(
         "Groq Model",
-        ["llama-3.3-70b-versatile", "llama-3.1-8b-instant", "llama-3.2-3b-preview"],
+        ["openai/gpt-oss-120b"],
     )
     st.divider()
     st.subheader("Budget Rule (%)")
